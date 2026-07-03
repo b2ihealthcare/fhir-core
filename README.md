@@ -1,3 +1,15 @@
+# 📢 We've Moved 📢
+
+B2i Healthcare is now part of IQVIA, and our open-source projects have a new home within the IQVIA GitHub organization.
+
+👉 Please visit: https://github.com/iqvia-hds-oss/fhir-core
+
+This repository is no longer actively maintained here and is being kept available for historical reference. For the latest source code, releases, issue tracking, and ongoing development, please use the corresponding repository in our new organization.
+
+We'd be delighted to see you there and appreciate your continued interest in our work!
+
+------------------------------------
+
 # FHIR Core Classes and Converters (R4, R4B, R5)
 
 The main object of this library is to shrink the original [org.hl7.fhir.core](https://github.com/hapifhir/org.hl7.fhir.core) model (R4, R4B and R5) and convertor jars into a OSGi bundle with as few dependencies as possible.
